@@ -10,19 +10,12 @@ class ProjectSeeder extends Seeder
     public function run(): void
     {
         // The last project appears first on the public page.
-        // Replace the sample entries with real work before submitting.
         $projects = [
             [
-                'title' => 'Sample Task Tracker',
-                'description' => 'A sample entry for an app that lists tasks and marks them as finished.',
+                'title' => 'KapeKultura',
+                'description' => 'A demo coffee shop website where customers can browse the menu, add drinks to their bag, and place a sample order. A virtual barista named Maya helps them choose a drink. Built with HTML, CSS, and JavaScript.',
                 'category' => 'Web',
-                'project_url' => 'https://example.com/tasks',
-            ],
-            [
-                'title' => 'Sample Poster Design',
-                'description' => 'A sample entry for design work that has no website link.',
-                'category' => 'Design',
-                'project_url' => null,
+                'project_url' => 'https://laarne.github.io/kapekultura/',
             ],
             [
                 'title' => 'GrowMate',

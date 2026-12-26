@@ -49,7 +49,7 @@ Run these inside the project folder, in this order.
     OWNER_PASSWORD=choose-a-password
     ```
 
-4. Create the tables, the owner account and the sample projects.
+4. Create the tables, the owner account and the first two projects.
 
     ```
     php artisan migrate --seed

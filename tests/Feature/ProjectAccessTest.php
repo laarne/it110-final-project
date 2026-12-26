@@ -56,9 +56,11 @@ class ProjectAccessTest extends TestCase
         config(['portfolio.owner' => ['name' => 'Owner', 'email' => 'owner@example.com', 'password' => 'password']]);
 
         $this->seed(DatabaseSeeder::class);
+        $projectCount = Project::count();
         $this->seed(DatabaseSeeder::class);
 
         $this->assertSame(1, User::where('is_owner', true)->count());
-        $this->assertSame(3, Project::count());
+        $this->assertGreaterThan(0, $projectCount);
+        $this->assertSame($projectCount, Project::count());
     }
 }
