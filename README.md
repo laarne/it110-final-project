@@ -18,7 +18,7 @@ deletes projects. Changes appear on the public page after a refresh.
 
 ## What you need
 
-- PHP 8.3 or newer and Composer ([Laravel Herd](https://herd.laravel.com) includes both)
+- PHP 8.4.1 or newer and Composer ([Laravel Herd](https://herd.laravel.com) includes both)
 - Node.js 22 or newer
 - Git
 
