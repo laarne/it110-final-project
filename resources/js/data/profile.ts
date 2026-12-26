@@ -1,9 +1,9 @@
 // Everything about you on the public page comes from this file.
-// This is sample text. Replace it with your own details.
+// TODO: the email and GitHub link are still samples.
 export const profile = {
-    name: 'Your Name',
-    headline: 'IT student who builds simple, useful websites.',
-    bio: 'This is a sample introduction. Use two or three sentences to say what you study, what you like to build, and what you want to do next.',
+    name: 'John Michael Beringuel',
+    headline: 'Information Systems student and founder of GrowMate.',
+    bio: 'I am a third-year BS Information Systems student at Caraga State University. I founded GrowMate, a mobile app prototype that helps people care for their plants and buy from local sellers.',
     email: 'you@example.com',
     github: 'https://github.com/your-username',
 };
