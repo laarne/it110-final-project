@@ -1,10 +1,9 @@
 // Everything about you on the public page comes from this file.
-// TODO: the email is still a sample.
 export const profile = {
     name: 'John Michael Beringuel',
     headline: 'Information Systems student and founder of GrowMate.',
     bio: 'I am a third-year BS Information Systems student at Caraga State University. I founded GrowMate, a mobile app prototype that helps people care for their plants and buy from local sellers.',
-    email: 'you@example.com',
+    email: 'jm3677545555555555@gmail.com',
     github: 'https://github.com/laarne',
 };
 
