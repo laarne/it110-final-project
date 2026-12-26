@@ -44,17 +44,28 @@ const sections = [
             </header>
 
             <main>
-                <section class="py-16 sm:py-24">
-                    <h1
-                        class="max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-6xl"
-                    >
-                        {{ profile.headline }}
-                    </h1>
-                    <p
-                        class="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground"
-                    >
-                        {{ profile.bio }}
-                    </p>
+                <section
+                    class="grid gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_18rem] lg:items-center lg:gap-12 lg:py-24"
+                >
+                    <div>
+                        <h1
+                            class="max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-6xl"
+                        >
+                            {{ profile.headline }}
+                        </h1>
+                        <p
+                            class="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground"
+                        >
+                            {{ profile.bio }}
+                        </p>
+                    </div>
+                    <img
+                        :src="profile.photo"
+                        :alt="`Portrait of ${profile.name}`"
+                        width="640"
+                        height="800"
+                        class="h-auto w-48 rounded-xl sm:w-60 lg:w-full"
+                    />
                 </section>
 
                 <section
