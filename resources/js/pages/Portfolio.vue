@@ -21,7 +21,7 @@ const sections = [
         <meta
             head-key="description"
             name="description"
-            :content="profile.headline"
+            :content="profile.bio"
         />
     </Head>
 
@@ -51,7 +51,7 @@ const sections = [
                         <h1
                             class="max-w-3xl text-4xl leading-tight font-semibold tracking-tight text-balance sm:text-6xl"
                         >
-                            {{ profile.headline }}
+                            {{ profile.name }}
                         </h1>
                         <p
                             class="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground"
@@ -131,7 +131,7 @@ const sections = [
                     <h2 id="skills-title" class="text-2xl font-semibold">
                         Skills
                     </h2>
-                    <div class="mt-8 grid gap-8 sm:grid-cols-3">
+                    <div class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
                         <div v-for="group in skillGroups" :key="group.title">
                             <h3
                                 class="text-sm font-medium text-teal-700 dark:text-teal-300"
